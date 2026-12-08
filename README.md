@@ -1,4 +1,4 @@
-# Sieci neuronowe — Laboratoria
+# Sieci neuronowe — laboratoria
 
 Repozytorium zawiera rozwiązania zadań laboratoryjnych z przedmiotu **Sieci neuronowe**, zrealizowane w języku Python z wykorzystaniem bibliotek `numpy`, `pandas`, `matplotlib` oraz `scikit-learn` (bez gotowych implementacji samych algorytmów sieci).
 
